@@ -27,11 +27,13 @@ Skills de Claude Code que se cargan solas en cualquier sesión que abra este rep
 | `remotion-to-hyperframes` | Convierte proyectos de Remotion y otros a HyperFrames |
 | `figma` | Lleva diseños de Figma a un video HyperFrames |
 | `voicestudio` | Controla la app VoiceStudio (debe estar instalada y abierta en tu PC): texto a voz, clonar voces, transcribir, doblar |
+| `earshot` | Se activa sola: crea efectos de sonido con código (clics, whooshes, ambientes, foley), sin GPU |
+| `real-sound` | Diseño, mezcla y masterización de sonido para videos con grabaciones reales con licencia |
 | `crisp` | Respuestas cortas y directas: se activa con `/crisp`, "crisp mode" o "sé breve"; se apaga con "normal mode" |
 | `find-skills` | Se activa sola: busca e instala skills nuevas del catálogo skills.sh |
 | `impeccable` | Se activa sola o con `/impeccable`: diseña, critica, audita y pule interfaces; revisa el diseño tras cada edición (hooks en `.claude/settings.json`) |
 
-Origen: [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill), [Leonxlnx/taste-skill-classics](https://github.com/Leonxlnx/taste-skill-classics), [Leonxlnx/imagegen-skills](https://github.com/Leonxlnx/imagegen-skills) (MIT), [pbakaus/impeccable](https://github.com/pbakaus/impeccable) (Apache 2.0), [vercel-labs/skills](https://github.com/vercel-labs/skills) (MIT), [shubhamv123/crisp](https://github.com/shubhamv123/crisp) (MIT), [haidrrrry/claude-remotion-skill](https://github.com/haidrrrry/claude-remotion-skill) (MIT), [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) (Apache 2.0) y [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) (AGPL-3.0) (ver `LICENSE` en cada carpeta).
+Origen: [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill), [Leonxlnx/taste-skill-classics](https://github.com/Leonxlnx/taste-skill-classics), [Leonxlnx/imagegen-skills](https://github.com/Leonxlnx/imagegen-skills) (MIT), [pbakaus/impeccable](https://github.com/pbakaus/impeccable) (Apache 2.0), [vercel-labs/skills](https://github.com/vercel-labs/skills) (MIT), [shubhamv123/crisp](https://github.com/shubhamv123/crisp) (MIT), [haidrrrry/claude-remotion-skill](https://github.com/haidrrrry/claude-remotion-skill) (MIT), [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) (Apache 2.0), [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) (AGPL-3.0) y [Leonxlnx/earshot](https://github.com/Leonxlnx/earshot) (MIT) (ver `LICENSE` en cada carpeta).
 
 ## Producción de video con IA (open-higgsfield-skills, 37 skills)
 

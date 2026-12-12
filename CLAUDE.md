@@ -9,3 +9,6 @@ Usa el Chromium completo, no el `chrome-headless-shell`: solo el completo confí
 
 ## HyperFrames (skills `hyperframes`, `hyperframes-cli` y relacionadas)
 Funciona sin ajustes: `node <skills>/hyperframes/scripts/plugin-cli.mjs render --quality draft -o out.mp4` usa el Chrome y el FFmpeg del contenedor. Al crear proyectos pasa `--skip-skills` a `init` (las skills ya están en este repo). Su telemetría (posthog) está bloqueada por la red; es normal.
+
+## earshot (skills `earshot` y `real-sound`)
+El programa `earshot` se instala con el script de inicio del entorno `mis-skills`. Si falta: `pip install "earshot @ git+https://github.com/Leonxlnx/earshot"`. Crear sonidos (`earshot make`) funciona solo con CPU y sin descargas. Escuchar (`describe`, `match`, `make --listen`...) necesita modelos de Hugging Face, que la red de este entorno no permite: no los prometas.
