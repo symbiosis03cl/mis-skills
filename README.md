@@ -19,4 +19,4 @@ Skills de Claude Code que se cargan solas en cualquier sesión que abra este rep
 | `find-skills` | Se activa sola: busca e instala skills nuevas del catálogo skills.sh |
 | `impeccable` | Se activa sola o con `/impeccable`: diseña, critica, audita y pule interfaces; revisa el diseño tras cada edición (hooks en `.claude/settings.json`) |
 
-Origen: [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) [Leonxlnx/taste-skill-classics](https://github.com/Leonxlnx/taste-skill-classics) [Leonxlnx/imagegen-skills](https://github.com/Leonxlnx/imagegen-skills) (MIT), [pbakaus/impeccable](https://github.com/pbakaus/impeccable) (Apache 2.0) y [vercel-labs/skills](https://github.com/vercel-labs/skills) (MIT) (ver `LICENSE` en cada carpeta).
+Origen: [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill), [Leonxlnx/taste-skill-classics](https://github.com/Leonxlnx/taste-skill-classics), [Leonxlnx/imagegen-skills](https://github.com/Leonxlnx/imagegen-skills) (MIT), [pbakaus/impeccable](https://github.com/pbakaus/impeccable) (Apache 2.0) y [vercel-labs/skills](https://github.com/vercel-labs/skills) (MIT) (ver `LICENSE` en cada carpeta).
