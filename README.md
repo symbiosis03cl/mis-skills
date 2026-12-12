@@ -16,6 +16,7 @@ Skills de Claude Code que se cargan solas en cualquier sesión que abra este rep
 | `imagegen-frontend-mobile` | Se activa sola: pantallas de apps móviles como imágenes |
 | `brandkit` | Se activa sola: láminas de identidad de marca (logo, paleta, tipografía) |
 | `image-to-code` | Se activa sola: genera el diseño en imágenes y luego construye el sitio |
+| `find-skills` | Se activa sola: busca e instala skills nuevas del catálogo skills.sh |
 | `impeccable` | Se activa sola o con `/impeccable`: diseña, critica, audita y pule interfaces; revisa el diseño tras cada edición (hooks en `.claude/settings.json`) |
 
-Origen: [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) [Leonxlnx/taste-skill-classics](https://github.com/Leonxlnx/taste-skill-classics) [Leonxlnx/imagegen-skills](https://github.com/Leonxlnx/imagegen-skills) (MIT) y [pbakaus/impeccable](https://github.com/pbakaus/impeccable) (Apache 2.0) (ver `LICENSE` en cada carpeta).
+Origen: [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) [Leonxlnx/taste-skill-classics](https://github.com/Leonxlnx/taste-skill-classics) [Leonxlnx/imagegen-skills](https://github.com/Leonxlnx/imagegen-skills) (MIT), [pbakaus/impeccable](https://github.com/pbakaus/impeccable) (Apache 2.0) y [vercel-labs/skills](https://github.com/vercel-labs/skills) (MIT) (ver `LICENSE` en cada carpeta).
