@@ -138,6 +138,10 @@ def fill(rid, values):
         for t in r["inputs"][role]:
             nid, _, inp = t.rpartition(".")
             wf[nid].setdefault("inputs", {})[inp] = val
+    for t, val in (values.get("set") or {}).items():  # params.set: {"node.input": value} for graph inputs no role covers
+        nid, _, inp = t.partition(".")  # first dot: input names can hold dots (resize_type.width)
+        if nid not in wf: raise SystemExit(f"{rid}: params.set names node {nid}, which the graph does not have")
+        wf[nid].setdefault("inputs", {})[inp] = val
     loc = direct.placeholders(wf)
     if loc:
         fills = dict(direct.sidecar(r).get("placeholders", {}))
@@ -194,7 +198,9 @@ def build_jobs(m0, tier, mdir):
     for s in m["shots"]:
         st, vd = s["still"], s["video"]; sid = s["id"]
         seed = st.get("seed") or 1000 + int(re.sub(r"\D", "", sid)[:2] or 0) * 7
-        still = add(f"{sid}_still", st["route"], {"prompt": st.get("prompt", ""), "seed": seed, "width": st["width"], "height": st["height"]}, "still", sid)
+        # a chained shot whose video route takes no end frame starts from the previous clip's last frame: its still is never used
+        unused = s.get("chain_from") and not st.get("approved") and "last_image" not in ROUTES.get(vd["route"], {}).get("inputs", {})
+        still = None if unused else add(f"{sid}_still", st["route"], {"prompt": st.get("prompt", ""), "seed": seed, "width": st["width"], "height": st["height"], **(st.get("params") or {})}, "still", sid)
         img = f"job:{still}" if still else None
         if st.get("approved") and os.path.isfile(os.path.join(mdir, st["approved"])): img = st["approved"]
         last = None; still_img = img
@@ -226,6 +232,7 @@ def build_jobs(m0, tier, mdir):
         add("music", au["music"]["route"], {"seconds": m["brief"]["length_s"] + 2, "seed": au["music"].get("seed") or 11, **au["music"].get("params", {})}, "audio")
     for i, fx in enumerate(au.get("sfx", [])):
         add(f"sfx{i+1}", fx["route"], {"seed": 20 + i, **fx.get("params", {})}, "audio")
+    jobs.sort(key=lambda j: j["kind"] != "audio")  # audio first: a lip-sync video may take job:voiceover as its audio
     return m, jobs, notes, assets
 
 

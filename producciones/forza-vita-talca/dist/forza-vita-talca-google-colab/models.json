@@ -1,0 +1,217 @@
+{
+ "v": 1,
+ "files": {
+  "ltx-2.3-22b-dev-fp8.safetensors": {
+   "dir": "checkpoints",
+   "skills": [
+    "lip-sync",
+    "reframe-aspect"
+   ],
+   "loaders": [
+    "CheckpointLoaderSimple.ckpt_name",
+    "LTXAVTextEncoderLoader.ckpt_name",
+    "LTXVAudioVAELoader.ckpt_name"
+   ],
+   "license": "Lightricks LTX-2 Community License (NOT OSI-approved; use restrictions, read it before commercial use)",
+   "repo": "Lightricks/LTX-2.3-fp8",
+   "path": "ltx-2.3-22b-dev-fp8.safetensors",
+   "revision": "91eda216f820e5ecb3d17dc9fe3b7cdaf56b587d",
+   "bytes": 29145431166,
+   "gated": false,
+   "url": "https://huggingface.co/Lightricks/LTX-2.3-fp8/resolve/91eda216f820e5ecb3d17dc9fe3b7cdaf56b587d/ltx-2.3-22b-dev-fp8.safetensors"
+  },
+  "ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors": {
+   "dir": "latent_upscale_models",
+   "skills": [
+    "ltx-iclora-utils",
+    "ltx25-image-to-video",
+    "restyle"
+   ],
+   "loaders": [
+    "LatentUpscaleModelLoader.model_name"
+   ],
+   "license": "Lightricks LTX-2 Community License (NOT OSI-approved; use restrictions, read it before commercial use)",
+   "repo": "Lightricks/LTX-2.5",
+   "path": "latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors",
+   "revision": "49b093a39c19169a8a81721dcc541e07e945232f",
+   "bytes": 995778752,
+   "gated": true,
+   "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/49b093a39c19169a8a81721dcc541e07e945232f/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors"
+  },
+  "gemma_3_12B_it_fp4_mixed.safetensors": {
+   "dir": "text_encoders",
+   "skills": [
+    "lip-sync",
+    "ltx-iclora-utils",
+    "shot-transitions"
+   ],
+   "loaders": [
+    "LTXAVTextEncoderLoader.text_encoder"
+   ],
+   "license": "Lightricks LTX-2 Community License (NOT OSI-approved; use restrictions, read it before commercial use)",
+   "repo": "Comfy-Org/ltx-2",
+   "path": "split_files/text_encoders/gemma_3_12B_it_fp4_mixed.safetensors",
+   "revision": "ccde4ba417d7900669fd56dd292a883cee11ff37",
+   "bytes": 9447702218,
+   "gated": false,
+   "url": "https://huggingface.co/Comfy-Org/ltx-2/resolve/ccde4ba417d7900669fd56dd292a883cee11ff37/split_files/text_encoders/gemma_3_12B_it_fp4_mixed.safetensors"
+  },
+  "ltx_2.3_22b_distilled_1.1_lora_dynamic_fro09_avg_rank_111_bf16.safetensors": {
+   "dir": "loras",
+   "skills": [
+    "lip-sync"
+   ],
+   "loaders": [
+    "LoraLoaderModelOnly.lora_name"
+   ],
+   "license": "Lightricks LTX-2 Community License (NOT OSI-approved; use restrictions, read it before commercial use)",
+   "repo": "Comfy-Org/ltx-2.3",
+   "path": "split_files/loras/ltx_2.3_22b_distilled_1.1_lora_dynamic_fro09_avg_rank_111_bf16.safetensors",
+   "revision": "f20f3a54378001e5e6d642acc84719cc78addf4b",
+   "bytes": 2741024390,
+   "gated": false,
+   "url": "https://huggingface.co/Comfy-Org/ltx-2.3/resolve/f20f3a54378001e5e6d642acc84719cc78addf4b/split_files/loras/ltx_2.3_22b_distilled_1.1_lora_dynamic_fro09_avg_rank_111_bf16.safetensors"
+  },
+  "qwen_image_edit_2511_fp8mixed.safetensors": {
+   "dir": "diffusion_models",
+   "skills": [
+    "image-edit"
+   ],
+   "loaders": [
+    "UNETLoader.unet_name"
+   ],
+   "license": "apache-2.0 (from the Hugging Face model card; confirm before commercial use)",
+   "repo": "Comfy-Org/Qwen-Image-Edit",
+   "path": "split_files/diffusion_models/qwen_image_edit_2511_fp8mixed.safetensors",
+   "revision": "f68ace85e60b4a02a323e394253731947657b7d2",
+   "bytes": 20533762817,
+   "gated": false,
+   "url": "https://huggingface.co/Comfy-Org/Qwen-Image-Edit/resolve/f68ace85e60b4a02a323e394253731947657b7d2/split_files/diffusion_models/qwen_image_edit_2511_fp8mixed.safetensors"
+  },
+  "ltx-2.5-audio-vae-bf16.safetensors": {
+   "dir": "vae",
+   "skills": [
+    "effect-recipe-read",
+    "ltx-iclora-utils",
+    "ltx25-image-to-video",
+    "one-take-vfx",
+    "restyle",
+    "shot-transitions"
+   ],
+   "loaders": [
+    "VAELoader.vae_name"
+   ],
+   "license": "Lightricks LTX-2 Community License (NOT OSI-approved; use restrictions, read it before commercial use)",
+   "repo": "Lightricks/LTX-2.5",
+   "path": "vae/ltx-2.5-audio-vae-bf16.safetensors",
+   "revision": "49b093a39c19169a8a81721dcc541e07e945232f",
+   "bytes": 364866540,
+   "gated": true,
+   "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/49b093a39c19169a8a81721dcc541e07e945232f/vae/ltx-2.5-audio-vae-bf16.safetensors"
+  },
+  "ltx-2.5-video-vae-conv-bf16.safetensors": {
+   "dir": "vae",
+   "skills": [
+    "ltx25-image-to-video"
+   ],
+   "loaders": [
+    "VAELoader.vae_name"
+   ],
+   "license": "Lightricks LTX-2 Community License (NOT OSI-approved; use restrictions, read it before commercial use)",
+   "repo": "Lightricks/LTX-2.5",
+   "path": "vae/ltx-2.5-video-vae-conv-bf16.safetensors",
+   "revision": "49b093a39c19169a8a81721dcc541e07e945232f",
+   "bytes": 1452269922,
+   "gated": true,
+   "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/49b093a39c19169a8a81721dcc541e07e945232f/vae/ltx-2.5-video-vae-conv-bf16.safetensors"
+  },
+  "qwen_2.5_vl_7b_fp8_scaled.safetensors": {
+   "dir": "text_encoders",
+   "skills": [
+    "effect-recipe-read",
+    "image-edit",
+    "ltx-iclora-utils",
+    "restyle"
+   ],
+   "loaders": [
+    "CLIPLoader.clip_name"
+   ],
+   "license": "apache-2.0 (from the Hugging Face model card; confirm before commercial use)",
+   "repo": "Comfy-Org/Qwen-Image",
+   "path": "split_files/text_encoders/qwen_2.5_vl_7b_fp8_scaled.safetensors",
+   "revision": "1f12b17be14c89b026c51a91d67c32f84bb047bc",
+   "bytes": 9384670680,
+   "gated": false,
+   "url": "https://huggingface.co/Comfy-Org/Qwen-Image/resolve/1f12b17be14c89b026c51a91d67c32f84bb047bc/split_files/text_encoders/qwen_2.5_vl_7b_fp8_scaled.safetensors"
+  },
+  "gemma4-12b-with-proj-ltx-2.5-bf16.safetensors": {
+   "dir": "text_encoders",
+   "skills": [
+    "ltx-iclora-utils",
+    "ltx25-image-to-video",
+    "restyle"
+   ],
+   "loaders": [
+    "CLIPLoader.clip_name"
+   ],
+   "license": "Lightricks LTX-2 Community License (NOT OSI-approved; use restrictions, read it before commercial use)",
+   "repo": "Lightricks/LTX-2.5",
+   "path": "text_encoders/gemma4-12b-with-proj-ltx-2.5-bf16.safetensors",
+   "revision": "49b093a39c19169a8a81721dcc541e07e945232f",
+   "bytes": 26263858182,
+   "gated": true,
+   "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/49b093a39c19169a8a81721dcc541e07e945232f/text_encoders/gemma4-12b-with-proj-ltx-2.5-bf16.safetensors"
+  },
+  "ltx-2.5-22b-distilled-UD-Q4_K_XL.gguf": {
+   "dir": "diffusion_models",
+   "skills": [
+    "ltx25-image-to-video"
+   ],
+   "loaders": [
+    "UnetLoaderGGUF.unet_name"
+   ],
+   "license": "Lightricks LTX-2 Community License (NOT OSI-approved; use restrictions, read it before commercial use)",
+   "repo": "unsloth/LTX-2.5-GGUF",
+   "path": "distilled/ltx-2.5-22b-distilled-UD-Q4_K_XL.gguf",
+   "revision": "ac3c540c6025903784336e99b2dc179385c4c3b7",
+   "bytes": 14000234880,
+   "gated": false,
+   "url": "https://huggingface.co/unsloth/LTX-2.5-GGUF/resolve/ac3c540c6025903784336e99b2dc179385c4c3b7/distilled/ltx-2.5-22b-distilled-UD-Q4_K_XL.gguf"
+  },
+  "qwen_image_vae.safetensors": {
+   "dir": "vae",
+   "skills": [
+    "effect-recipe-read",
+    "image-edit",
+    "ltx-iclora-utils",
+    "restyle"
+   ],
+   "loaders": [
+    "VAELoader.vae_name"
+   ],
+   "license": "apache-2.0 (from the Hugging Face model card; confirm before commercial use)",
+   "repo": "Comfy-Org/Qwen-Image",
+   "path": "split_files/vae/qwen_image_vae.safetensors",
+   "revision": "1f12b17be14c89b026c51a91d67c32f84bb047bc",
+   "bytes": 253806246,
+   "gated": false,
+   "url": "https://huggingface.co/Comfy-Org/Qwen-Image/resolve/1f12b17be14c89b026c51a91d67c32f84bb047bc/split_files/vae/qwen_image_vae.safetensors"
+  },
+  "ltx-2.3-spatial-upscaler-x2-1.1.safetensors": {
+   "dir": "latent_upscale_models",
+   "skills": [
+    "lip-sync"
+   ],
+   "loaders": [
+    "LatentUpscaleModelLoader.model_name"
+   ],
+   "license": "Lightricks LTX-2 Community License (NOT OSI-approved; use restrictions, read it before commercial use)",
+   "repo": "Lightricks/LTX-2.3",
+   "path": "ltx-2.3-spatial-upscaler-x2-1.1.safetensors",
+   "revision": "c1521179de480464f366a98a9d9b2acc4cc097b9",
+   "bytes": 995743560,
+   "gated": false,
+   "url": "https://huggingface.co/Lightricks/LTX-2.3/resolve/c1521179de480464f366a98a9d9b2acc4cc097b9/ltx-2.3-spatial-upscaler-x2-1.1.safetensors"
+  }
+ }
+}

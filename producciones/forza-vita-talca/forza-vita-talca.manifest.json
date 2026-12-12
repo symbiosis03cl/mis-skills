@@ -1,0 +1,199 @@
+{
+ "schema_version": "1.0",
+ "created": "2026-12-12T12:00:00",
+ "id": "forza-vita-talca",
+ "brief": {
+  "prompt": "Un chico moreno atlético sale de la tienda FORZA VITA y dice a cámara: «Muy pronto en Talca, algo nuevo está por llegar para el cuidado de la salud y bienestar de todos.»",
+  "kind": "product",
+  "length_s": 10,
+  "aspect": "9:16",
+  "fps": 24,
+  "style": "photoreal mall storefront at night, deep forest green and lime accents, cool overhead LED light, 35mm commercial look",
+  "audio": {
+   "narration": true,
+   "music": false,
+   "sfx": false,
+   "lip_sync": true,
+   "music_file": null,
+   "language": "es"
+  },
+  "captions": "burned",
+  "deliverables": [
+   "9:16"
+  ],
+  "commercial_use": false,
+  "defaults_used": [
+   "fps 24",
+   "sin música (solo la voz del chico)",
+   "subtítulos quemados (formato vertical)",
+   "referencia de voz CC0 de Freesound (Hombre 1 hablando, ID 364033)"
+  ]
+ },
+ "target": {
+  "kind": "google_colab",
+  "url": "",
+  "gpu": "A100 40GB",
+  "vram_gb": 40,
+  "budget": {
+   "max_gpu_minutes": 60,
+   "max_credits": null,
+   "credit_unit": "compute units",
+   "deadline_minutes": null
+  }
+ },
+ "tier": "standard",
+ "tier_reason": "Colab: L4 24 GB o A100; standard es el nivel por defecto del cuaderno con L4",
+ "caps": {
+  "still_retries": 2,
+  "still_variants": 1,
+  "video_retries": 1,
+  "continuity_regens": 1,
+  "max_renders": 12,
+  "max_gpu_minutes": 60,
+  "pass_mean": 3.5,
+  "pass_min": 3
+ },
+ "gates": {
+  "bible": "auto",
+  "plan": "human",
+  "spend": "human",
+  "final": "human"
+ },
+ "stages": {
+  "intake": "done",
+  "preflight": "pending",
+  "bible": "pending",
+  "plan": "pending",
+  "stills": "pending",
+  "video": "pending",
+  "continuity": "pending",
+  "audio": "pending",
+  "post": "pending",
+  "assembly": "pending",
+  "critique": "pending"
+ },
+ "bible": {
+  "path": "forza-vita-talca/bible.md",
+  "logline": "Un chico atlético sale de la nueva tienda FORZA VITA y anuncia que algo nuevo llega pronto a Talca.",
+  "cast": [
+   {
+    "id": "chico",
+    "descriptor": "young Latino man in his mid-20s, warm tan brown skin, short black hair with a clean fade, light stubble, athletic muscular build, fitted black sleeveless training tank top with a small white FV logo on the chest, black joggers, white sneakers",
+    "ref_image": null,
+    "seed": null
+   }
+  ],
+  "style": "fachada real de la tienda (foto del cliente), verde bosque y lima, luz LED fría de centro comercial",
+  "lut": null,
+  "voice": "voz masculina joven, cálida y segura, español de Chile"
+ },
+ "shots": [
+  {
+   "id": "s01",
+   "beat": "1 sale de la tienda",
+   "start_s": 0.0,
+   "duration_s": 3,
+   "type": "character",
+   "framing": "wide to medium",
+   "camera": "static locked-off",
+   "cast": [
+    "chico"
+   ],
+   "location": "fachada FORZA VITA",
+   "narration": null,
+   "sfx": null,
+   "chain_from": null,
+   "transition_in": "cut",
+   "still": {
+    "route": "fix.edit",
+    "status": "pending",
+    "prompt": "Add a young Latino man in his mid-20s, warm tan brown skin, short black hair with a clean fade, light stubble, athletic muscular build, fitted black sleeveless training tank top with a small white FV logo on the chest, black joggers, white sneakers, stepping out through the open glass door of the store toward the camera, full body visible inside the doorway, mid-stride, confident smile, lit by the store's cool LED light. Keep the storefront, the FORZA VITA sign, the window posters, the shelves and all text exactly as they are. Photorealistic, natural skin texture, correct anatomy.",
+    "seed": null,
+    "params": {
+     "image": "inputs/tienda_9x16.png"
+    }
+   },
+   "video": {
+    "route": "video.i2v",
+    "status": "pending",
+    "prompt": "Static camera. The athletic young man walks out of the store doorway straight toward the camera with relaxed confident steps, arms swinging naturally, and stops close to the camera in a waist-up medium shot, looking directly into the lens with a friendly smile. The storefront and signage stay still behind him.",
+    "seed": null,
+    "strength1": 0.7
+   },
+   "status": "pending",
+   "extra": []
+  },
+  {
+   "id": "s02",
+   "beat": "2 anuncio a cámara",
+   "start_s": 3.0,
+   "duration_s": 7,
+   "type": "dialogue",
+   "framing": "medium",
+   "camera": "static locked-off",
+   "cast": [
+    "chico"
+   ],
+   "location": "fachada FORZA VITA",
+   "narration": "Muy pronto en Talca, algo nuevo está por llegar para el cuidado de la salud y bienestar de todos.",
+   "sfx": null,
+   "chain_from": "s01",
+   "transition_in": "cut",
+   "still": {
+    "route": "still.klein",
+    "status": "pending",
+    "prompt": "(no se usa: esta toma parte del último fotograma de s01)",
+    "seed": null
+   },
+   "video": {
+    "route": "video.lipsync",
+    "status": "pending",
+    "prompt": "The athletic young man stands in front of the FORZA VITA store and talks warmly and confidently to the camera in Spanish, his lips moving with each word, small natural head nods and an open hand gesture. The camera stays still and fixed on him.",
+    "seed": null,
+    "params": {
+     "audio": "job:voiceover",
+     "set": {
+      "297.resize_type.width": 704,
+      "297.resize_type.height": 1280,
+      "302.width": 352,
+      "302.height": 640,
+      "332.duration": 7.0
+     }
+    }
+   },
+   "status": "pending",
+   "extra": []
+  }
+ ],
+ "audio": {
+  "voiceover": {
+   "route": "audio.voice",
+   "status": "pending",
+   "seed": 7,
+   "params": {
+    "voice": "inputs/voz_referencia.wav",
+    "set": {
+     "1.language": "Spanish (es)",
+     "1.exaggeration": 0.6
+    }
+   }
+  }
+ },
+ "post": [],
+ "assembly": {
+  "status": "pending",
+  "xfade": 0.0,
+  "beats_file": null,
+  "captions": "burned",
+  "exports": [],
+  "output": null
+ },
+ "cost": {
+  "renders": 0,
+  "estimate_gpu_minutes": null,
+  "actual_gpu_minutes": 0,
+  "rates_s_per_render": {},
+  "rates_note": "unverified assumptions"
+ },
+ "log": []
+}

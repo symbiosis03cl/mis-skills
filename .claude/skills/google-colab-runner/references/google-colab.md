@@ -40,3 +40,9 @@ When to use Google Colab: the user has no local GPU (or less than 16 GB), does n
 - The model URL resolution covers 92 of 111 files; `models.json` marks the rest `url: null` and the notebook lists them as not downloaded.
 - Custom node `requirements.txt` installs can conflict with Google Colab's preinstalled torch; check `/content/comfyui.log`.
 - The T4 has no bf16 and 16 GB; LTX 22B graphs may not fit even at draft.
+
+## Job params the packager understands
+- `shot.still.params` is passed to the still job, so an edit route (`fix.edit`) can take the user's photo: `{"image": "inputs/photo.png"}`.
+- `params.set` (`{"node.input": value}`) writes graph inputs no role covers, for example the lip-sync graph's square crop and 5 s audio trim (`297.resize_type.width`, `302.width`, `332.duration`) or Chatterbox's `1.language`. The node id ends at the first dot.
+- `"audio": "job:voiceover"` feeds the voiceover output to a lip-sync shot; audio jobs run first.
+- A chained shot whose video route takes no end frame gets no still job (it starts from the previous clip's last frame).

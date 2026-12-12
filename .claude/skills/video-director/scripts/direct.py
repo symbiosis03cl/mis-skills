@@ -303,6 +303,8 @@ class Runner:
                 val = s.sh(s.client(r["skill"]) + ["upload", val], f"upload {os.path.basename(str(val))}").get("name", val)
             for t in r["inputs"][role]:
                 sets += ["--set", f"{t}={json.dumps(val) if not isinstance(val, str) else val}"]
+        for t, val in (values.get("set") or {}).items():  # params.set: {"node.input": value} for inputs no role covers
+            sets += ["--set", f"{t}={json.dumps(val) if not isinstance(val, str) else val}"]
         wf = os.path.join(SKILLS, r["skill"], "workflows", r["workflow"])
         loc = placeholders(json.load(open(wf)))
         if loc:  # {{PLACEHOLDER}} graphs (motionfield, forkfield): sidecar defaults, then UPPERCASE params, must cover all
@@ -430,7 +432,7 @@ class Runner:
             ref = j.get("ref")
             for n in range(len(j["attempts"]) + 1, 2 + caps["still_retries"] + caps.get("still_variants", 1) - 1):
                 if not s.budget_ok("still"): j["status"] = "blocked"; return "blocked"
-                f = s.render(rid, {"prompt": prompt, "seed": seed, "width": j["width"], "height": j["height"]}, f"still {sh['id']} #{n} ({rid})", out)
+                f = s.render(rid, {"prompt": prompt, "seed": seed, "width": j["width"], "height": j["height"], **(j.get("params") or {})}, f"still {sh['id']} #{n} ({rid})", out)
                 v = s.judge(f, prompt, ref)
                 ok = s.passed(v)
                 j["attempts"].append({"n": n, "route": rid, "seed": seed, "prompt": prompt, "ref": ref, "file": f,
