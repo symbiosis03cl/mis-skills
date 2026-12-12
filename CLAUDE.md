@@ -6,3 +6,6 @@ Remotion no puede descargar su propio Chrome aquí (remotion.media está bloquea
     --browser-executable=/opt/pw-browsers/chromium --chrome-mode=chrome-for-testing
 
 Usa el Chromium completo, no el `chrome-headless-shell`: solo el completo confía en el certificado del proxy y carga Google Fonts.
+
+## HyperFrames (skills `hyperframes`, `hyperframes-cli` y relacionadas)
+Funciona sin ajustes: `node <skills>/hyperframes/scripts/plugin-cli.mjs render --quality draft -o out.mp4` usa el Chrome y el FFmpeg del contenedor. Al crear proyectos pasa `--skip-skills` a `init` (las skills ya están en este repo). Su telemetría (posthog) está bloqueada por la red; es normal.
