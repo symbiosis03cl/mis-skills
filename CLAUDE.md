@@ -12,3 +12,6 @@ Funciona sin ajustes: `node <skills>/hyperframes/scripts/plugin-cli.mjs render -
 
 ## earshot (skills `earshot` y `real-sound`)
 El programa `earshot` se instala con el script de inicio del entorno `mis-skills`. Si falta: `pip install "earshot @ git+https://github.com/Leonxlnx/earshot"`. Crear sonidos (`earshot make`) funciona solo con CPU y sin descargas. Escuchar (`describe`, `match`, `make --listen`...) necesita modelos de Hugging Face, que la red de este entorno no permite: no los prometas.
+
+## openverse-sfx
+La red del entorno `mis-skills` permite `api.openverse.org` (búsqueda) y `cdn.freesound.org` (descarga). Los resultados de Jamendo (música) usan otros servidores que la red puede bloquear: si una descarga de Jamendo falla, elige un resultado de Freesound. Las dependencias de Python (`librosa`, `matplotlib`) no vienen instaladas: `pip install librosa matplotlib`.
