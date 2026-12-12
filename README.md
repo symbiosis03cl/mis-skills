@@ -21,3 +21,9 @@ Skills de Claude Code que se cargan solas en cualquier sesión que abra este rep
 | `impeccable` | Se activa sola o con `/impeccable`: diseña, critica, audita y pule interfaces; revisa el diseño tras cada edición (hooks en `.claude/settings.json`) |
 
 Origen: [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill), [Leonxlnx/taste-skill-classics](https://github.com/Leonxlnx/taste-skill-classics), [Leonxlnx/imagegen-skills](https://github.com/Leonxlnx/imagegen-skills) (MIT), [pbakaus/impeccable](https://github.com/pbakaus/impeccable) (Apache 2.0), [vercel-labs/skills](https://github.com/vercel-labs/skills) (MIT) y [shubhamv123/crisp](https://github.com/shubhamv123/crisp) (MIT) (ver `LICENSE` en cada carpeta).
+
+## Producción de video con IA (open-higgsfield-skills, 37 skills)
+
+Convierten una idea de una línea en un video corto terminado (guion, tomas, imágenes, video, voz, música, subtítulos y montaje) usando solo modelos abiertos. **Necesitan un servidor ComfyUI con GPU** (tu propio PC con tarjeta gráfica, Google Colab o un ComfyUI alojado). La skill principal es `video-director`; las demás (`flux3-klein-stills`, `ltx25-image-to-video`, `lip-sync`, `voiceover`, `music-sfx`, `film-assembly`, `subtitles-captions`, `google-colab-runner`, etc.) las usa ella o se pueden pedir por separado.
+
+Origen: [mojomast/open-higgsfield-skills](https://github.com/mojomast/open-higgsfield-skills). Licencias en `.claude/skills/_licenses/open-higgsfield-skills/`; los pesos de los modelos tienen licencias propias.
